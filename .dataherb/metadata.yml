@@ -1,0 +1,49 @@
+name: 2026 U.S. Home Renovation Planning Cost Data
+description: City-level total-project planning ranges for home renovation project types in published California and Washington markets. Planning benchmarks, not quotes.
+contributors:
+  - name: Renology
+    link: https://www.therenology.com/
+data:
+  - name: City renovation cost planning ranges
+    description: Versioned 2026 city and project-type low-to-high planning ranges in U.S. dollars.
+    path: data/city-cost-ranges-2026.csv
+    format: csv
+    size: 4056 bytes
+    fields:
+      - name: year
+        description: Temporal coverage year for the planning range.
+      - name: state
+        description: Two-letter U.S. state code.
+      - name: metro
+        description: City or metro label as published by Renology.
+      - name: metro_slug
+        description: Normalized city or metro identifier.
+      - name: project
+        description: Renovation project-type label.
+      - name: project_slug
+        description: Normalized project-type identifier.
+      - name: low_usd
+        description: Low end of the total-project planning range in U.S. dollars.
+      - name: high_usd
+        description: High end of the total-project planning range in U.S. dollars.
+      - name: price_basis
+        description: Explicit unit and scope; total_project_usd for every included record.
+      - name: source_url
+        description: Canonical Renology Cost Index URL.
+      - name: upstream_date_modified
+        description: Modification date reported by the upstream dataset.
+      - name: retrieved_at
+        description: Date the versioned snapshot was retrieved.
+  - name: City renovation cost metadata and records
+    description: Dataset-level provenance, dates, license, disclosure, limitations context, and all records.
+    path: data/city-cost-ranges-2026.json
+    format: json
+    size: 12444 bytes
+license:
+  - name: Creative Commons Attribution 4.0 International
+    link: https://creativecommons.org/licenses/by/4.0/
+references:
+  - name: Renology Renovation Cost Index 2026
+    link: https://www.therenology.com/cost-index
+  - name: Renology methodology
+    link: https://www.therenology.com/methodology
