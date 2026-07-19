@@ -1,0 +1,15 @@
+{
+  "name": "renology-renovation-cost-data",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reproducible city-level snapshots of the Renology Renovation Cost Index.",
+  "type": "module",
+  "scripts": {
+    "update": "node scripts/update-snapshot.mjs",
+    "test": "node --test tests/validate.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

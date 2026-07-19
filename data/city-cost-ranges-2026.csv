@@ -1,0 +1,29 @@
+year,state,metro,metro_slug,project,project_slug,low_usd,high_usd,price_basis,source_url,upstream_date_modified,retrieved_at
+2026,CA,Calabasas,calabasas,Kitchen,kitchen,66000,110000,total_project_usd,https://www.therenology.com/cost-index,2026-05-19,2026-07-19
+2026,CA,Culver City,culver-city,Adu Garage,adu-garage,215000,385000,total_project_usd,https://www.therenology.com/cost-index,2026-05-19,2026-07-19
+2026,CA,Encino,encino,Bathroom,bathroom,36000,60000,total_project_usd,https://www.therenology.com/cost-index,2026-05-19,2026-07-19
+2026,CA,Encino,encino,Kitchen,kitchen,66000,110000,total_project_usd,https://www.therenology.com/cost-index,2026-05-19,2026-07-19
+2026,CA,La Jolla,la-jolla,Adu Garage,adu-garage,200000,350000,total_project_usd,https://www.therenology.com/cost-index,2026-05-19,2026-07-19
+2026,CA,Long Beach,long-beach,Adu Garage,adu-garage,215000,385000,total_project_usd,https://www.therenology.com/cost-index,2026-05-19,2026-07-19
+2026,CA,Los Angeles,los-angeles,Adu Garage,adu-garage,215000,385000,total_project_usd,https://www.therenology.com/cost-index,2026-05-19,2026-07-19
+2026,CA,Los Angeles,los-angeles,Bathroom,bathroom,36000,60000,total_project_usd,https://www.therenology.com/cost-index,2026-05-19,2026-07-19
+2026,CA,Los Angeles,los-angeles,Kitchen,kitchen,66000,110000,total_project_usd,https://www.therenology.com/cost-index,2026-05-19,2026-07-19
+2026,CA,Los Angeles,los-angeles,Outdoor Living,outdoor-living,26000,48000,total_project_usd,https://www.therenology.com/cost-index,2026-05-19,2026-07-19
+2026,CA,Los Angeles,los-angeles,Roofing,roofing,17000,26000,total_project_usd,https://www.therenology.com/cost-index,2026-05-19,2026-07-19
+2026,CA,Malibu,malibu,Kitchen,kitchen,66000,110000,total_project_usd,https://www.therenology.com/cost-index,2026-05-19,2026-07-19
+2026,CA,San Diego,san-diego,Adu Garage,adu-garage,200000,350000,total_project_usd,https://www.therenology.com/cost-index,2026-05-19,2026-07-19
+2026,CA,San Diego,san-diego,Bathroom,bathroom,33000,55000,total_project_usd,https://www.therenology.com/cost-index,2026-05-19,2026-07-19
+2026,CA,San Diego,san-diego,Kitchen,kitchen,61000,99000,total_project_usd,https://www.therenology.com/cost-index,2026-05-19,2026-07-19
+2026,CA,San Diego,san-diego,Outdoor Living,outdoor-living,24000,44000,total_project_usd,https://www.therenology.com/cost-index,2026-05-19,2026-07-19
+2026,CA,San Diego,san-diego,Roofing,roofing,15000,24000,total_project_usd,https://www.therenology.com/cost-index,2026-05-19,2026-07-19
+2026,CA,San Francisco,san-francisco,Adu Garage,adu-garage,235000,415000,total_project_usd,https://www.therenology.com/cost-index,2026-05-19,2026-07-19
+2026,CA,San Francisco,san-francisco,Bathroom,bathroom,39000,65000,total_project_usd,https://www.therenology.com/cost-index,2026-05-19,2026-07-19
+2026,CA,San Francisco,san-francisco,Kitchen,kitchen,72000,115000,total_project_usd,https://www.therenology.com/cost-index,2026-05-19,2026-07-19
+2026,CA,San Francisco,san-francisco,Outdoor Living,outdoor-living,29000,52000,total_project_usd,https://www.therenology.com/cost-index,2026-05-19,2026-07-19
+2026,CA,San Francisco,san-francisco,Roofing,roofing,18000,29000,total_project_usd,https://www.therenology.com/cost-index,2026-05-19,2026-07-19
+2026,WA,Issaquah,issaquah,Kitchen,kitchen,55000,90000,total_project_usd,https://www.therenology.com/cost-index,2026-05-19,2026-07-19
+2026,WA,Seattle,seattle,Adu Garage,adu-garage,180000,320000,total_project_usd,https://www.therenology.com/cost-index,2026-05-19,2026-07-19
+2026,WA,Seattle,seattle,Bathroom,bathroom,30000,50000,total_project_usd,https://www.therenology.com/cost-index,2026-05-19,2026-07-19
+2026,WA,Seattle,seattle,Kitchen,kitchen,55000,90000,total_project_usd,https://www.therenology.com/cost-index,2026-05-19,2026-07-19
+2026,WA,Seattle,seattle,Outdoor Living,outdoor-living,22000,40000,total_project_usd,https://www.therenology.com/cost-index,2026-05-19,2026-07-19
+2026,WA,Seattle,seattle,Roofing,roofing,14000,22000,total_project_usd,https://www.therenology.com/cost-index,2026-05-19,2026-07-19

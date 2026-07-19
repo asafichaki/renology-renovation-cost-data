@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite the dataset and link to the canonical Renology Cost Index."
+title: "2026 U.S. Home Renovation Planning Cost Data"
+type: dataset
+version: 1.0.0
+date-released: 2026-07-19
+authors:
+  - name: Renology
+    website: "https://www.therenology.com"
+publisher: JOYOAI LLC
+license: CC-BY-4.0
+url: "https://github.com/asafichaki/renology-renovation-cost-data"
+repository-code: "https://github.com/asafichaki/renology-renovation-cost-data"
+keywords:
+  - home renovation
+  - remodeling costs
+  - California
+  - Washington
+  - open data
+  - construction planning

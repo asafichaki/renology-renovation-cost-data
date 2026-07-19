@@ -1,0 +1,52 @@
+{
+  "profile": "tabular-data-package",
+  "name": "renology-renovation-cost-data-2026",
+  "title": "2026 U.S. Home Renovation Planning Cost Data",
+  "description": "City-level total-project planning ranges from the Renology Renovation Cost Index. Planning benchmarks, not quotes.",
+  "homepage": "https://www.therenology.com/cost-index",
+  "version": "1.0.0",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Renology Renovation Cost Index 2026",
+      "path": "https://www.therenology.com/cost-index"
+    },
+    {
+      "title": "Renology methodology",
+      "path": "https://www.therenology.com/methodology"
+    }
+  ],
+  "resources": [
+    {
+      "name": "city-cost-ranges-2026",
+      "path": "data/city-cost-ranges-2026.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": ["state", "metro_slug", "project_slug"],
+        "fields": [
+          { "name": "year", "type": "integer" },
+          { "name": "state", "type": "string", "constraints": { "required": true, "pattern": "^[A-Z]{2}$" } },
+          { "name": "metro", "type": "string", "constraints": { "required": true } },
+          { "name": "metro_slug", "type": "string", "constraints": { "required": true } },
+          { "name": "project", "type": "string", "constraints": { "required": true } },
+          { "name": "project_slug", "type": "string", "constraints": { "required": true } },
+          { "name": "low_usd", "type": "integer", "constraints": { "required": true, "minimum": 1 } },
+          { "name": "high_usd", "type": "integer", "constraints": { "required": true, "minimum": 1 } },
+          { "name": "price_basis", "type": "string", "constraints": { "required": true, "enum": ["total_project_usd"] } },
+          { "name": "source_url", "type": "string", "format": "uri" },
+          { "name": "upstream_date_modified", "type": "date" },
+          { "name": "retrieved_at", "type": "date" }
+        ]
+      }
+    }
+  ]
+}

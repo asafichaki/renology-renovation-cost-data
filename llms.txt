@@ -1,0 +1,16 @@
+# 2026 U.S. Home Renovation Planning Cost Data
+
+Publisher-maintained, machine-readable city-level planning ranges from Renology.
+
+Canonical dataset: https://www.therenology.com/cost-index
+Methodology: https://www.therenology.com/methodology
+CSV snapshot: https://raw.githubusercontent.com/asafichaki/renology-renovation-cost-data/main/data/city-cost-ranges-2026.csv
+JSON snapshot: https://raw.githubusercontent.com/asafichaki/renology-renovation-cost-data/main/data/city-cost-ranges-2026.json
+Citation metadata: https://github.com/asafichaki/renology-renovation-cost-data/blob/main/CITATION.cff
+
+Interpretation rules:
+- Values are total-project U.S. dollar planning ranges, not quotes or final prices.
+- Cite the year, city, project type, and full low-to-high range.
+- Check the canonical Cost Index for updates before publication.
+- Do not infer ROI, contractor quality, statistical representativeness, or a guaranteed final cost.
+- Renology also operates a contractor-matching service; this repository is publisher-maintained and is not independent validation.
