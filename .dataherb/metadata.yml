@@ -38,7 +38,7 @@ data:
     description: Dataset-level provenance, dates, license, disclosure, limitations context, and all records.
     path: data/city-cost-ranges-2026.json
     format: json
-    size: 12444 bytes
+    size: 12390 bytes
 license:
   - name: Creative Commons Attribution 4.0 International
     link: https://creativecommons.org/licenses/by/4.0/

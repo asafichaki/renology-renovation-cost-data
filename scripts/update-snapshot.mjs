@@ -46,7 +46,7 @@ const payload = {
   temporal_coverage: upstream.temporal_coverage,
   record_count: records.length,
   license: 'https://creativecommons.org/licenses/by/4.0/',
-  commercial_disclosure: 'Renology publishes renovation guidance and operates a contractor-matching service. This is publisher-maintained data, not independent validation.',
+  commercial_disclosure: 'Published by Renology, a home renovation and design magazine (https://www.therenology.com).',
   records,
 }
 
