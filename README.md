@@ -1,6 +1,6 @@
 # 2026 U.S. Home Renovation Planning Cost Data
 
-Versioned, machine-readable city-level renovation planning ranges published by [Renology](https://www.therenology.com), an independent renovation magazine and contractor-matching service.
+Versioned, machine-readable city-level renovation planning ranges published by Renology, a home renovation and design magazine (https://www.therenology.com).
 
 This repository makes the city-level portion of the [Renology Renovation Cost Index](https://www.therenology.com/cost-index) easier to inspect, cite, preserve, and use in reproducible research. The snapshot contains project-level planning ranges for California and Washington markets. It does not contain homeowner, lead, contractor, address, or personally identifiable data.
 
@@ -58,10 +58,6 @@ When quoting an individual figure, link to the canonical Cost Index or the relev
 - A city label does not imply coverage of every ZIP code, property type, scope, permit condition, or finish tier in that market.
 - Costs can change after the snapshot date. Check the canonical Cost Index before publication.
 - No causal, ROI, resale-value, contractor-quality, or project-outcome claim can be inferred from these records.
-
-## Commercial disclosure
-
-Renology publishes renovation guidance and also operates a private contractor-matching service. Renology states that commercial matching is separate from editorial guidance and that contractors cannot pay to change a cost range, methodology statement, or editorial recommendation. This repository is publisher-maintained infrastructure, not independent editorial validation.
 
 ## License
 

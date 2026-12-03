@@ -1,6 +1,6 @@
 # 2026 U.S. Home Renovation Planning Cost Data
 
-Publisher-maintained, machine-readable city-level planning ranges from Renology.
+Machine-readable city-level planning ranges from Renology, a home renovation and design magazine (https://www.therenology.com).
 
 Canonical dataset: https://www.therenology.com/cost-index
 Methodology: https://www.therenology.com/methodology
@@ -13,4 +13,3 @@ Interpretation rules:
 - Cite the year, city, project type, and full low-to-high range.
 - Check the canonical Cost Index for updates before publication.
 - Do not infer ROI, contractor quality, statistical representativeness, or a guaranteed final cost.
-- Renology also operates a contractor-matching service; this repository is publisher-maintained and is not independent validation.
